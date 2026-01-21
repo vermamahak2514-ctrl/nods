@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(120deg, #ff9a9e, #fad0c4, #a1c4fd);
+  color: #333;
+}
+
+/* 🌈 Hero */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  color: white;
+}
+
+.hero h1 {
+  font-family: 'Pacifico', cursive;
+  font-size: 4rem;
+}
+
+.hero p {
+  font-size: 1.3rem;
+}
+
+/* 🧱 Cards */
+.card {
+  background: white;
+  margin: 30px auto;
+  padding: 30px;
+  max-width: 800px;
+  border-radius: 25px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+  animation: fadeIn 1.2s ease-in;
+}
+
+.card h2 {
+  color: #ff6f91;
+}
+
+/* 📸 Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* 🌈 Rainbow Divider */
+.rainbow {
+  height: 6px;
+  width: 80%;
+  margin: 40px auto;
+  border-radius: 10px;
+  background: linear-gradient(
+    90deg,
+    red, orange, yellow, green, blue, indigo, violet
+  );
+}
+
+/* 🕯️ Candle */
+.candle-box {
+  text-align: center;
+}
+
+button {
+  background: #ffb703;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 30px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ffd166;
+}
+
+/* 💬 Textarea */
+textarea {
+  width: 100%;
+  height: 110px;
+  border-radius: 15px;
+  padding: 15px;
+  border: 2px solid #ffafcc;
+  font-family: Poppins;
+}
+
+/* 🐾 Floating Paws */
+.paws {
+  position: fixed;
+  bottom: -20px;
+  width: 100%;
+  text-align: center;
+  font-size: 2rem;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.5;
+}
+
+@keyframes floatUp {
+  from { transform: translateY(0); }
+  to { transform: translateY(-120vh); }
+}
+
+/* ✨ Fade In */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ❤️ Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  color: white;
+}
