@@ -4,7 +4,7 @@ A simple and creative dog-themed website built using HTML and CSS.
 
 🌐 Live Website
 
-View Nods
+[Visit Nods Website](https://vermamahak2514-ctrl.github.io/nods/)
 
 🛠️ Technologies Used
 
